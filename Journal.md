@@ -21,3 +21,15 @@ Phase 3: Training Montage
 The purpose of the loop in this scenario is to repeat the same action multiple times without having to write the same code over and over. Each time the loop runs, the hero gains 20 experience points and a message is printed showing the current training day and XP.
 
 If I needed to simulate 100 days of training instead of 5, I would only need to change the loop condition from `day <= 5` to `day <= 100`. The loop would automatically repeat the training process for all 100 days.
+
+--------------------------------------------------------
+
+Phase 4: The Victory Check
+
+For Phase 4, I used a while loop for the final boss battle. I chose a while loop because I did not know exactly how many rounds the battle would take. The loop continues as long as both the hero and the boss have more than 0 health.
+
+Inside the loop, the hero attacks the boss and the boss attacks the hero. After each round, their health is reduced. Once one or both characters reach 0 health, the condition of the while loop becomes false and the battle ends.
+
+I then used an if statement to determine the winner. I also included a condition for a draw in case both characters are defeated during the same round.
+
+This is different from the for loop in Phase 3 because the training loop had a known number of repetitions: 5 days. The boss battle uses a while loop because the number of repetitions depends on what happens during the fight.
