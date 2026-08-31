@@ -35,3 +35,30 @@ for (let day = 1; day <= 5; day++) {
 }
 
 console.log("Final Experience Points:", experiencePoints);
+
+// Phase 4: Final Boss Battle
+let bossHealth = 150;
+
+console.log("=== Final Boss Battle ===");
+console.log("Hero Health:", currentHealth);
+console.log("Boss Health:", bossHealth);
+
+while (currentHealth > 0 && bossHealth > 0) {
+    // Hero attacks the boss
+    bossHealth -= 30;
+
+    // Boss attacks the hero
+    currentHealth -= 20;
+
+    console.log("Hero attacks! Boss health is now " + bossHealth);
+    console.log("Boss attacks! Hero health is now " + currentHealth);
+}
+
+// Determine the winner
+if (currentHealth <= 0 && bossHealth <= 0) {
+    console.log("It's a draw! Both the hero and the boss were defeated.");
+} else if (currentHealth > 0) {
+    console.log("The hero wins!");
+} else {
+    console.log("The boss wins!");
+}
